@@ -1,12 +1,11 @@
 Go to main branch
 
-### Change version number:
+### Change version number (using find/replace on old version)
 
 * In dnp3/Cargo.toml
 * ffi/bindings/java/examples/pom.xml (the dnp3 dependency)
 * conformance/pom.xml (the dnp3.version property)
 * guide/sitedata.json
-* 
 
 In every example project file now
 Change oo-bindgen tag (if required):
